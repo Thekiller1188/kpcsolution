@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: u36uh-vpzxm
+created: 2026-01-10T23:24:48+01:00
